@@ -13,7 +13,7 @@ final readonly class PageInput
         public int $page,
     ) {
         if ($total < 0) {
-            throw new \InvalidArgumentException('total must be >= 0');
+            throw new \InvalidArgumentException("total must be >= 0");
         }
     }
 }

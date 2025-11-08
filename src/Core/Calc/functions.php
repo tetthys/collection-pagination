@@ -12,13 +12,9 @@ function compute_meta(PageInput $in): PageMeta
 {
     $total = $in->total;
 
-    $per = $in->perPage <= 0
-        ? ($total > 0 ? $total : 1)
-        : $in->perPage;
+    $per = $in->perPage <= 0 ? ($total > 0 ? $total : 1) : $in->perPage;
 
-    $last = $total === 0
-        ? 1
-        : intdiv($total + ($per - 1), $per);
+    $last = $total === 0 ? 1 : intdiv($total + ($per - 1), $per);
 
     $page = $in->page;
     if ($page < 1) {
