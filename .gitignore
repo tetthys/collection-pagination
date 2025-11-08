@@ -1,0 +1,54 @@
+# Composer
+/vendor/
+composer.lock
+
+# PHPUnit / Pest cache
+/.phpunit.result.cache
+/.pest.cache
+/.phpunit.cache
+/.pest.phpunit.cache
+
+# Coverage
+/coverage/
+/build/
+/clover.xml
+/phpunit.xml
+/pest.xml
+
+# IDE
+/.idea/
+/.vscode/
+/*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Docker artifacts
+/.docker/
+/docker-data/
+/docker-cache/
+/tmp/
+
+# Logs
+/storage/logs/
+*.log
+
+# Node (if ever used for docs or tooling)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS / Misc
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# PHP-CS-Fixer / PHPStan
+/.php-cs-fixer.cache
+/.phpstan.cache
+
+# Testbench temp
+tests/Laravel/storage/
+tests/Laravel/bootstrap/cache/
